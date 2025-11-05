@@ -1,0 +1,44 @@
+<nav>
+
+
+ <button class="menu-toggle" (click)="menuOpen = !menuOpen">
+    
+  </button>
+
+
+
+
+            <ul    class= "menu" [class.open]="menuOpen">
+            <!-- NÃO UTILIZAR links de HTML (href) -->
+            <!-- <li><a href="testes">Testes</a></li> -->
+
+            <!-- <li><a [routerLink]="['/']" routerLinkActive="rotaActiva" [routerLinkActiveOptions]="{exact:true}">Home</a></li> -->
+            <li><a routerLink="home" routerLinkActive="rotaActiva">Homem |</a></li>
+            <li><a routerLink="mulher" routerLinkActive="rotaActiva">Mulher</a></li>
+            <p> <img src="logo.png" alt=""> </p>
+            <li><a routerLink="crianca" routerLinkActive="rotaActiva">Criança |</a></li>
+            <li><a routerLink="acessorio" routerLinkActive="rotaActiva">Acessórios</a></li>
+
+
+            <!-- class="user-icons" *ngIf="isAuthenticated " -->
+
+
+            <!-- <li><a routerLink="clientes" routerLinkActive="rotaActiva">Tabela-Clientes</a></li> -->
+
+        </ul>
+        
+            <div class="registo">
+                <fa-icon [icon]="faClipboard" title="Wishlist"></fa-icon>
+                <fa-icon [icon]="faUser" title="Perfil"></fa-icon>
+                <fa-icon [icon]="faLogout" title="Logout"></fa-icon>
+            </div>
+
+            <i class="fa-regular fa-clipboard"></i>
+
+
+    
+
+
+
+
+</nav>
