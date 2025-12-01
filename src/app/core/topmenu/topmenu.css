@@ -15,10 +15,10 @@ a {
 }
 
 
-a:hover, .rotaActiva {
+/* a:hover, .rotaActiva {
     background-color: red;
     color: white;
-}
+} */
 
 
 img{
@@ -103,17 +103,17 @@ nav .menu .logo img{
     border-top: 1px solid #ccc;
   }
 
-  /* Quando aberto, mostra */
+ 
   nav .menu.open {
     display: flex;
   }
 
-  /* Esconde logo no mobile (para não quebrar layout) */
+  
   nav .menu .logo {
     display: none;
   }
 
-  /* Ícones continuam visíveis à direita */
+  
   .registo {
     margin-left: auto;
   }
@@ -151,3 +151,143 @@ nav .menu .logo img{
   transform: scale(1.15);
   transition: 0.2s;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-item {
+  position: relative;
+}
+
+.menu-item > a {
+  text-decoration: none;
+  color: black;
+  padding: 8px 10px;
+  display: block;
+}
+
+/* Submenu escondido */
+
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border: 1px solid #ddd;
+  list-style: none;
+  padding: 8px 0;
+  margin: 0;
+  display: none;
+  min-width: 150px;
+  z-index: 1000;
+}
+
+/* Mostrar submenu ao passar o rato */
+
+
+.menu-item:hover .submenu {
+  display: block;
+}
+
+.submenu li a {
+  display: block;
+  padding: 8px 12px;
+  color: black;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.submenu li a:hover {
+  background: #f0f0f0;
+}
+
+/* Opção mobile - quando o menu abre (já tens esta classe) */
+/* .menu.open {
+  display: block;
+  flex-direction: column;
+}  */
+
+
+.banner-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem auto;
+  max-width: 900px; /* largura máxima */
+  overflow: hidden;
+}
+
+.second {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  filter: brightness(80%); /* escurece um pouco a imagem para destacar o texto */
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%; /* centraliza verticalmente */
+  left: 50%; /* centraliza horizontalmente */
+  transform: translate(-50%, -50%); /* ajuste de centralização */
+  color: #fff;
+  font-size: 4rem; /* tamanho do texto */
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  text-shadow: 2px 2px 8px rgba(194, 184, 184, 0.7);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+
+.dest h1{
+text-align: center;
+
+}
+
+.bannerr-container {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.first-banner {
+  width: 300px;
+  height: auto;
+  border: 2px solid transparent; 
+  border-radius: 4px;
+ 
+  cursor: pointer;
+}
+
+.first-banner:hover {
+  border: 2px solid red;
+}
+

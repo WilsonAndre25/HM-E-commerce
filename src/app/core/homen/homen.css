@@ -1,0 +1,56 @@
+
+.navbar {
+  background-color: #333;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-item {
+  position: relative;
+}
+
+.menu-item > a {
+  display: block;
+  padding: 14px 20px;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.menu-item > a:hover {
+  background-color: #444;
+}
+
+/* Submenu escondido por defeito */
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%; /* aparece debaixo do item */
+  left: 0;
+  background: #444;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-width: 160px;
+}
+
+/* Mostrar submenu ao passar o rato */
+.menu-item:hover .submenu {
+  display: block;
+}
+
+.submenu li a {
+  display: block;
+  padding: 10px 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.submenu li a:hover {
+  background-color: #555;
+}

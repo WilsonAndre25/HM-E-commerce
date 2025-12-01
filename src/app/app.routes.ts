@@ -1,4 +1,16 @@
 import { Routes } from '@angular/router';
-import {  } from '@angular/router';
 
-export const routes: Routes = [];
+import { Login } from './core/login/login';
+import { Homen } from './core/homen/homen';
+
+export const routes: Routes = [
+
+
+    {
+        path: 'login',
+        component:Login,
+        title: 'Login'
+
+    }
+
+];

@@ -1,44 +1,105 @@
 <nav>
 
+    <button class="menu-toggle" (click)="menuOpen = !menuOpen">
 
- <button class="menu-toggle" (click)="menuOpen = !menuOpen">
-    
-  </button>
+    </button>
+   
+    <ul class="menu" [class.open]="menuOpen">
+        <!-- NÃO UTILIZAR links de HTML (href) -->
+        <!-- <li><a href="testes">Testes</a></li> -->
 
+        <!-- <li><a [routerLink]="['/']" routerLinkActive="rotaActiva" [routerLinkActiveOptions]="{exact:true}">Home</a></li> -->
+        <li class="menu-item"><a routerLink="home" routerLinkActive="rotaActiva">Homem |</a>
+            <ul class="submenu">
+                <li><a routerLink="">Casacos</a></li>
+                <li><a routerLink="">Camisas</a></li>
+                <li><a routerLink="">Calças</a></li>
+                <li><a routerLink="">Sweatshirts</a></li>
+                <li><a routerLink="">Polos</a></li>
+                <li><a routerLink="">Sapatos</a></li>
+                <li><a routerLink="/homem/Todos">Todos</a></li>
+            </ul>
 
+        </li>
+        <li class="menu-item"><a routerLink="mulher" routerLinkActive="rotaActiva">Mulher</a>
 
+            <ul class="submenu">
+                <li><a routerLink="">Vestidos</a></li>
+                <li><a routerLink="">Tops</a></li>
+                <li><a routerLink="">Saias</a></li>
+                <li><a routerLink="">Sapatos</a></li>
+            </ul>
 
-            <ul    class= "menu" [class.open]="menuOpen">
-            <!-- NÃO UTILIZAR links de HTML (href) -->
-            <!-- <li><a href="testes">Testes</a></li> -->
-
-            <!-- <li><a [routerLink]="['/']" routerLinkActive="rotaActiva" [routerLinkActiveOptions]="{exact:true}">Home</a></li> -->
-            <li><a routerLink="home" routerLinkActive="rotaActiva">Homem |</a></li>
-            <li><a routerLink="mulher" routerLinkActive="rotaActiva">Mulher</a></li>
-            <p> <img src="logo.png" alt=""> </p>
-            <li><a routerLink="crianca" routerLinkActive="rotaActiva">Criança |</a></li>
-            <li><a routerLink="acessorio" routerLinkActive="rotaActiva">Acessórios</a></li>
-
-
-            <!-- class="user-icons" *ngIf="isAuthenticated " -->
-
-
-            <!-- <li><a routerLink="clientes" routerLinkActive="rotaActiva">Tabela-Clientes</a></li> -->
-
-        </ul>
-        
-            <div class="registo">
-                <fa-icon [icon]="faClipboard" title="Wishlist"></fa-icon>
-                <fa-icon [icon]="faUser" title="Perfil"></fa-icon>
-                <fa-icon [icon]="faLogout" title="Logout"></fa-icon>
-            </div>
-
-            <i class="fa-regular fa-clipboard"></i>
+        </li>
+        <p> <img src="logo.png" alt=""> </p>
 
 
-    
+        <li class="menu-item"><a routerLink="crianca" routerLinkActive="rotaActiva">Criança |</a>
+
+            <ul class="submenu">
+                <li><a routerLink="">Menino</a></li>
+                <li><a routerLink="">Menina</a></li>
+                <li><a routerLink="">Bebé</a></li>
+            </ul>
 
 
+        </li>
+        <li class="menu-item"><a routerLink="acessorio" routerLinkActive="rotaActiva">Acessórios</a>
 
+            <ul class="submenu">
+                <li><a routerLink="">Jóias</a></li>
+                <li><a routerLink="">Malas</a></li>
+                <li><a routerLink="">Cintos</a></li>
+            </ul>
+
+        </li>
+
+        <!-- class="user-icons" *ngIf="isAuthenticated " -->
+        <!-- <li><a routerLink="clientes" routerLinkActive="rotaActiva">Tabela-Clientes</a></li> -->
+
+    </ul>
+
+    <div class="registo">
+        <fa-icon [icon]="faClipboard" title="Wishlist"></fa-icon>
+        <fa-icon [icon]="faUser" title="Perfil"></fa-icon>
+
+        <a routerLink="login" routerLinkActive="rotaActiva"> <fa-icon [icon]="faLogout" title="Logout"></fa-icon></a>
+
+    </div>
 
 </nav>
+
+<div class="banner-container">
+
+
+
+    
+    <img src="slider1.jpg" alt="saldo" class="second" />
+    <div class="banner-text">SALDO</div>
+
+
+
+
+
+</div>
+
+
+
+<div class="dest">
+    <h1> Destaques</h1>
+</div>
+
+<div class="bannerr-container">
+    <img src="oversized_hooded_jacket_1.jpg" alt="saldo" class="first-banner" />
+    <img src="oversized_hooded_jacket_2.jpg" alt="saldo" class="first-banner" />
+    <img src="oversized_padded_coat_1.jpg" alt="saldo" class="first-banner" />
+    <div class="banner-text"></div>
+
+</div>
+<div class="bannerr-container">
+    <img src="oversized_padded_coat_2.jpg" alt="saldo" class="first-banner" />
+    <img src="moulin_suit_jacket_2.jpg" alt="saldo" class="first-banner" />
+    <img src="moulin_suit_jacket_1.jpg" alt="saldo" class="first-banner" />
+    <div class="banner-text"></div>
+
+</div>

@@ -4,14 +4,14 @@ import { Footer } from "./core/footer/footer";
 import { Login } from "./core/login/login";
 import{Header} from "./core/header/header"
 
-
+import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
 
 
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Footer, Login,Header],
+  imports: [RouterOutlet, Footer, Login,Header, FontAwesomeModule],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

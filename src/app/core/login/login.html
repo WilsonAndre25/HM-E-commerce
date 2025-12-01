@@ -1,11 +1,29 @@
 
+<section id="modal" *ngIf="showModal">
+  <section class="behindcontent" >
 
+    <section id="modalContent" (click)="$event.stopPropagation()">
 
- <!-- class="user-icons" *ngIf="isAuthenticated " -->
-             <!-- <div class="registo" >
-             <fa-icon [icon]="faClipboard" title="Wishlist"></fa-icon>
-             <fa-icon [icon]="faUser" title="Perfil"></fa-icon>
-             <fa-icon [icon]="faLogout" title="Logout"></fa-icon>
-             </div>
+      <div class="controlAcesso">
+        <h3>Controlo de acessos</h3>
 
-          <i class="fa-regular fa-clipboard"></i> -->
+        <p>
+          <label for="email">E-mail:</label>
+          <input size="32" type="email" id="email" autofocus required>
+        </p>
+
+        <p>
+          <label for="senha">Senha:</label>
+          <input size="32" type="password" id="senha" required>
+        </p>
+
+        <p class="buttonAcesso">
+          <button id="btValidar">Validar</button>
+        </p>
+      </div>
+
+      <span class="closeButton">X</span>
+
+    </section>
+  </section>
+</section>

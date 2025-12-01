@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, OnDestroy, OnInit } from '@angular/core';
+
+
 import { RouterEvent, RouterLink, RouterLinkActive } from '@angular/router';
 
 // import {faUser, faCoffe} from '@fortawesome/fontawesome-svg-core'
@@ -8,27 +10,36 @@ import { faUser } from '@fortawesome/free-solid-svg-icons';
 import { faRightFromBracket } from '@fortawesome/free-solid-svg-icons';
 
 
-
-
-
-
-
-@Component({
-
+@Component({  
+ 
   selector: 'app-topmenu',
   imports: [RouterLink,RouterLinkActive,FontAwesomeModule ],
   templateUrl: './topmenu.html',
   styleUrl: './topmenu.css',
 
 })
-export class Topmenu {
+export class Topmenu  {
+
+  
+
+
+
+
+
+
+
+
+
+
+
 
   faClipboard = faClipboard;
   faUser = faUser;
   faLogout = faRightFromBracket;
 
-
   menuOpen=false
+
+
 }
 
 
